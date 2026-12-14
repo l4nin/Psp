@@ -1,0 +1,15 @@
+almacen-0.png
+almacen-1.png
+almacen-2.png
+almacen-3.png
+almacen-4.png
+almacen-5.png
+camionetaD.png
+camionetaI.png
+libgdx.png
+paquete.png
+paqueteAm.png
+vida-0.png
+vida-1.png
+vida-2.png
+vida-3.png
